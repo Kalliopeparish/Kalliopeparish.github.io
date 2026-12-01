@@ -1,0 +1,21 @@
+{
+  "articles": [
+    {
+      "path": "about.html",
+      "title": "About this site",
+      "description": "Some additional details about the website",
+      "author": [],
+      "contents": "\n\n\n\n",
+      "last_modified": "2026-12-01T19:34:50+00:00"
+    },
+    {
+      "path": "index.html",
+      "title": "Kalliope W. Parish",
+      "description": "Welcome to my website. I hope you enjoy it!\n",
+      "author": [],
+      "contents": "\nWelcome\nHi! My name is Kalliope Parish. I am a student at Santa Barbara City College.\nI am interested in technical theater, specifically sound and scenic design. I spent a year in Ireland studying stage management and technical theater. I am continuing my studies at SBCC.\nA question I care about\nDespite our world\nSomething I have learned with data\nIn this class PSY 150 I have learned how to read in and analyze data. I have experienced making a claim and finding data to back it up.\nSee my work on GitHub\n\n\n\n\n\n\n",
+      "last_modified": "2026-12-01T19:34:50+00:00"
+    }
+  ],
+  "collections": []
+}
