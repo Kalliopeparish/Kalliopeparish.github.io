@@ -23,7 +23,7 @@ I am interested in technical theater, specifically sound and scenic design. I sp
 
 ## A question I care about
 
-Despite our world 
+What is one thing that makes you truly happy?
 
 ## Something I have learned with data
 
@@ -31,16 +31,7 @@ In this class PSY 150 I have learned how to read in and analyze data. I have exp
 
 [See my work on GitHub](https://github.com/YOUR-USERNAME)
 
-```{r, echo=FALSE}
 
-hist(
-  mtcars$mpg,
-  main = "Miles per gallon in the mtcars data",
-  xlab = "Miles per gallon",
-  col = "#7FC8C2",
-  border = "white"
-)
-```
 
 
 
